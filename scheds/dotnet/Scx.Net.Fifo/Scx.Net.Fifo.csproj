@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <PublishAot>true</PublishAot>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Scx.Net.Core.Impl\Scx.Net.Core.Impl.csproj" />
+    <ProjectReference Include="..\Scx.Net.Core\Scx.Net.Core.csproj" />
+  </ItemGroup>
+
+</Project>
